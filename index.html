@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galería: Perros en Situación de Calle</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <main class="contenedor">
+        <h1>Galería de Concientización: Perros en Situación de Calle</h1>
+        <p>Haga clic en cualquier imagen para ampliarla.</p>
+        
+        <!-- Cuadrícula de la galería -->
+        <div class="galeria-grid">
+            <div class="galeria-item"><img src="img/imagen1.jpg" alt="Perro abandonado 1"></div>
+            <div class="galeria-item"><img src="img/imagen2.jpg" alt="Perro abandonado 2"></div>
+            <div class="galeria-item"><img src="img/imagen3.jpg" alt="Perro abandonado 3"></div>
+            <div class="galeria-item"><img src="img/imagen4.jpg" alt="Perro abandonado 4"></div>
+            <div class="galeria-item"><img src="img/imagen5.jpg" alt="Perro abandonado 5"></div>
+            <div class="galeria-item"><img src="img/imagen6.jpg" alt="Perro abandonado 6"></div>
+        </div>
+    </main>
+
+    <!-- Ventana emergente (Modal) para el JavaScript -->
+    <div id="miModal" class="modal">
+        <span class="cerrar">&times;</span>
+        <img class="contenido-modal" id="imgAmpliada">
+    </div>
+
+    <!-- Vinculación del archivo JavaScript -->
+    <script src="galeria.js"></script>
+</body>
+</html>

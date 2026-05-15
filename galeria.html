@@ -1,0 +1,30 @@
+HTML <!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mi Galería Dinámica</title>
+<link rel="stylesheet" href="galeria.css">
+</head>
+<body>
+ 
+    <h1>Huellas Con Futuro</h1>
+ 
+    <div class="galeria">
+<img src="img/imagen1.jpg" alt="Perro 1">
+<img src="img/imagen2.jpg" alt="Playa Paraíso">
+<img src="img/imagen3.jpg" alt="Ciudad Moderna">
+<img src="img/imagen4.jpg" alt="Bosque de Pinos">
+<img src="img/imagen5.jpg" alt="Atardecer Dorado">
+<img src="img/imagen6.jpg" alt="Cascada Escondida">
+</div>
+ 
+    <div id="miModal" class="modal">
+<span class="cerrar">&times;</span>
+<img class="modal-contenido" id="imgExpandida">
+<div id="descripcion"></div>
+</div>
+ 
+    <script src="galeria.js"></script>
+</body>
+</html>
